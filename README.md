@@ -6,8 +6,8 @@ It covers what seed saving is, why it matters, how to take and donate seeds at H
 
 ## Files
 
-- `index.html`: the whole site in one file (styles and script included).
+- `indexseed.html`: the whole site in one file (styles and script included).
 
 ## View it
 
-Open `index.html` in a browser, or turn on GitHub Pages (Settings → Pages → deploy from the `main` branch, root folder) to get a public link.
+Open `indexseed.html` in a browser, or turn on GitHub Pages (Settings → Pages → deploy from the `main` branch, root folder) to get a public link.
